@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<!--
+
+    Denne siden viser hvordan vi kan ha flere HTML-sider
+    som lenker til hverandre. 
+-->
+
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+
+    <title>Om meg - Min nettside</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html">Hjem</a>
+        <a href="side2.html">Om meg</a>
+    </nav>
+
+
+    <main>
+        <h1>Om meg</h1>
+
+        <!-- ═══ PROFILBILDE ═══ -->
+        <img
+            src="https://picsum.photos/150/150"
+            alt="Profilbilde"
+            class="profilbilde"
+        >
+        <!--
+            class="profilbilde" lar oss style dette bildet
+            spesielt i CSS-filen. Se style.css for mer info!
+
+        -->
+
+        <h2> Om meg</h2>
+        <p>
+            Hei! Jeg er en elev som lærer HTML og CSS.
+            Dette er min første nettside!
+        </p>
+
+        <!-- ═══ INTERESSER ═══ -->
+        <h2>Mine interesser</h2>
+        <ul>
+            <li>Spille dataspill</li>
+            <li>Høre på musikk</li>
+            <li>Være med venner</li>
+            <li>Lære programmering</li>
+        </ul>
+
+        <h2>Mine favoritter</h2>
+        <!--
+            Her bruker vi en DEFINISJONSLISTE (<dl>).
+            Den er perfekt for å vise "nøkkel: verdi"-par.
+        -->
+        <dl>
+            <dt>Favorittfarge</dt>
+            <dd>Blå</dd>
+
+            <dt>Favorittmat</dt>
+            <dd>Taco</dd>
+
+            <dt>Favorittfag</dt>
+            <dd>Matte og naturfag</dd>
+        </dl>
+
+        <h2>Kontakt meg</h2>
+        <p>
+            Du kan sende meg en e-post:
+            <a href="mailto:eksempel@skole.no">eksempel@skole.no</a>
+        </p>
+
+        <p>
+            <a href="index.html">← Tilbake til forsiden</a>
+        </p>
+
+    </main>
+
+    <!-- ═══ BUNNTEKST ═══ -->
+    <footer>
+        <p>Laget av S & R</p>
+    </footer>
+
+</body>
+</html>
