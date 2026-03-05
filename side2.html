@@ -1,89 +1,66 @@
+<a href="login.html">Logg inn</a>
 <!DOCTYPE html>
-<!--
-
-    Denne siden viser hvordan vi kan ha flere HTML-sider
-    som lenker til hverandre. 
--->
-
 <html lang="no">
 <head>
     <meta charset="UTF-8">
-
-    <title>Om meg - Min nettside</title>
-
+    <title>Historien om Counter-Strike</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <nav>
-        <a href="index.html">Hjem</a>
-        <a href="side2.html">Om meg</a>
-    </nav>
+<nav>
+    <a href="index.html">Hjem</a>
+    <a href="side2.html">Historie & Detaljer</a>
+</nav>
 
+<main>
 
-    <main>
-        <h1>Om meg</h1>
+<h1>Historien om Counter-Strike</h1>
 
-        <!-- ═══ PROFILBILDE ═══ -->
-        <img
-            src="https://picsum.photos/150/150"
-            alt="Profilbilde"
-            class="profilbilde"
-        >
-        <!--
-            class="profilbilde" lar oss style dette bildet
-            spesielt i CSS-filen. Se style.css for mer info!
-
-        -->
-
-        <h2> Om meg</h2>
+<section class="flex-section">
+    <div class="text">
+        <h2>Counter-Strike 1.6</h2>
         <p>
-            Hei! Jeg er en elev som lærer HTML og CSS.
-            Dette er min første nettside!
+            Counter-Strike 1.6 ble en revolusjon innen online gaming.
+            Spillet var enkelt, men ekstremt konkurransedyktig.
+            Mange spillere mener at dette var gullalderen.
         </p>
+    </div>
+    <div class="image">
+        <img src="c:\Users\ryfik\Downloads\fight-me-cs-1-6-is-better-v0-rpwd221szamd1.jpg" alt="CS 1.6">
+    </div>
+</section>
 
-        <!-- ═══ INTERESSER ═══ -->
-        <h2>Mine interesser</h2>
-        <ul>
-            <li>Spille dataspill</li>
-            <li>Høre på musikk</li>
-            <li>Være med venner</li>
-            <li>Lære programmering</li>
-        </ul>
-
-        <h2>Mine favoritter</h2>
-        <!--
-            Her bruker vi en DEFINISJONSLISTE (<dl>).
-            Den er perfekt for å vise "nøkkel: verdi"-par.
-        -->
-        <dl>
-            <dt>Favorittfarge</dt>
-            <dd>Blå</dd>
-
-            <dt>Favorittmat</dt>
-            <dd>Taco</dd>
-
-            <dt>Favorittfag</dt>
-            <dd>Matte og naturfag</dd>
-        </dl>
-
-        <h2>Kontakt meg</h2>
+<section class="flex-section reverse">
+    <div class="text">
+        <h2>CS:GO</h2>
         <p>
-            Du kan sende meg en e-post:
-            <a href="mailto:eksempel@skole.no">eksempel@skole.no</a>
+            CS:GO tok serien til e-sport nivå.
+            Med Majors, millioner av seere og profesjonelle lag,
+            ble spillet en global suksess.
         </p>
+    </div>
+    <div class="image">
+        <img src="c:\Users\ryfik\Downloads\8097ea1a614b4ae7b07aad1bb4e2f3ab.png" alt="CSGO">
+    </div>
+</section>
 
-        <p>
-            <a href="index.html">← Tilbake til forsiden</a>
-        </p>
+<section class="center-section">
+    <img src="c:\Users\ryfik\Downloads\counter-strike-2-pc-game-steam-cover.jpg" alt="CS2">
+    <h2>CS2 – Fremtiden</h2>
+    <p>
+        CS2 forbedrer grafikken, fysikken og konkurransesystemet.
+        Sub-tick systemet gjør spillet mer presist enn noen gang.
+        Dette markerer en ny æra for Counter-Strike.
+    </p>
+</section>
 
-    </main>
+</main>
 
-    <!-- ═══ BUNNTEKST ═══ -->
-    <footer>
-        <p>Laget av S & R</p>
-    </footer>
+<footer>
+    <p><a href="index.html">← Tilbake til hovedsiden</a></p>
+</footer>
 
 </body>
 </html>

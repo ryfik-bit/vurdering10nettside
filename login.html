@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <title>Innlogging</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main class="login-container">
+
+    <h1>Logg inn for å fortsette</h1>
+
+    <form class="login-form" id="loginForm" novalidate>
+
+        <label for="username">Brukernavn</label>
+        <input type="text" id="username" placeholder="Skriv brukernavn">
+
+        <label for="password">Passord</label>
+        <input type="password" id="password" placeholder="Skriv passord">
+
+        <p id="error-message" style="color:red; margin-top:10px;"></p>
+
+        <button type="submit">Logg inn</button>
+
+    </form>
+
+</main>
+
+<script>
+document.getElementById("loginForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const username = document.getElementById("username").value;
+    const password = document.getElementById("password").value;
+    const errorMessage = document.getElementById("error-message");
+
+    if (username === "" || password === "") {
+        errorMessage.textContent = "Vennligst fyll inn både brukernavn og passord.";
+        return;
+    }
+
+    if (username === "admin" && password === "1234") {
+        localStorage.setItem("loggedIn", "true");
+        window.location.href = "index.html";
+    } else {
+        errorMessage.textContent = "Feil brukernavn eller passord.";
+    }
+});
+</script>
+
+</body>
+</html>

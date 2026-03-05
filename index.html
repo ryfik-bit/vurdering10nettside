@@ -1,106 +1,102 @@
+<a href="login.html">Logg inn</a>
 <!DOCTYPE html>
-<!--
-    ╔═══════════════════════════════════════════════════════════════╗
-    ║  VELKOMMEN TIL HTML!                                          ║
-    ║  Dette er en kommentar - nettleseren ignorerer denne teksten  ║
-    ║  Kommentarer starter med <!-- og slutter med -- >              ║
-    ╚═══════════════════════════════════════════════════════════════╝
-
-    Linjen over (<!DOCTYPE html>) forteller nettleseren at dette
-    er et HTML5-dokument. Den skal alltid være på første linje!
--->
-
 <html lang="no">
-<!--
-    <html> er rot-elementet som inneholder ALT innhold på siden.
-    lang="no" forteller at språket på siden er norsk.
--->
-
 <head>
-    <meta charset="UTF-8"> <!--charset="UTF-8" sørger for at norske bokstaver som æ, ø og å vises riktig-->
-    <title>Min første nettside</title>
+    <meta charset="UTF-8">
+    <title>Counter-Strike Univers</title>
     <link rel="stylesheet" href="style.css">
 </head>
+<script>
+if (localStorage.getItem("loggedIn") !== "true") {
+    window.location.href = "login.html";
+}
+</script>
+<script>
+function logout() {
+    localStorage.removeItem("loggedIn");
+    window.location.href = "login.html";
+}
+</script>
 
 <body>
-    <!--
-        <body> inneholder ALT som vises på nettsiden: Tekst, bilder, lenker, osv.
-    -->
 
-    <!-- ═══ NAVIGASJONSMENY ═══ -->
-    <nav>
-        <!--
-            Inni har vi lenker (<a>) som tar oss til andre sider.
-        -->
-        <a href="index.html">Hjem</a>
-        <a href="side2.html">Om meg</a>
-    </nav>
+<nav>
+    <a href="index.html">Hjem</a>
+    <a href="side2.html">Historie & Detaljer</a>
+</nav>
 
-    <main>
-        <!-- <main> markerer hovedinnholdet på siden -->
+<header class="hero">
+    <h1>Counter-Strike Universet</h1>
+    <p>Fra 1.6 til CS2 – et av verdens mest ikoniske skytespill</p>
+</header>
 
-        <!-- ═══ OVERSKRIFTER ═══ -->
-        <h1>Velkommen til min nettside!</h1>
-        <!--
-            <h1> er den største overskriften. Det finnes 6 nivåer: <h1> til <h6>-->
+<main>
 
-        <h2>Hva er HTML?</h2>
-    
+<section class="flex-section">
+    <div class="text">
+        <h2>Hva er Counter-Strike?</h2>
         <p>
-            HTML står for <strong>HyperText Markup Language</strong>.
-            Det er språket vi bruker for å lage strukturen på nettsider.
+            Counter-Strike er en taktisk førstepersons skytespillserie
+            hvor to lag kjemper mot hverandre: Terrorister og Counter-Terrorister.
+            Spillet handler ikke bare om å skyte – det handler om strategi,
+            samarbeid og presisjon.
         </p>
+    </div>
+    <div class="image">
+        <!-- LIM INN BILDELENKE HER -->
+        <img src="c:\Users\ryfik\Downloads\header.jpg" alt="CS bilde">
+    </div>
+</section>
 
+
+<section class="center-section">
+    <img src="c:\Users\ryfik\Downloads\cs2-team.webp" alt="CS2 gameplay">
+    <h2>Den nyeste generasjonen – CS2</h2>
+    <p>
+        Counter-Strike 2 er bygget på Source 2-motoren og gir bedre grafikk,
+        mer realistisk røyk, forbedret fysikk og bedre tick-system.
+        Spillet krever høy konsentrasjon og rask reaksjonsevne.
+    </p>
+</section>
+
+
+<section class="flex-section reverse">
+    <div class="text">
+        <h2>Hvorfor er strategi så viktig?</h2>
         <p>
-            Med HTML kan vi lage overskrifter, avsnitt, bilder, lenker
-            og mye mer. <em> Med bruk av blant annet HTML kan alle slags nettsider lages</em>
+            I Counter-Strike kan ett feil steg koste hele runden.
+            Lag må kommunisere, kontrollere økonomien sin
+            og vite når de skal angripe eller trekke seg tilbake.
         </p>
+    </div>
+    <div class="image">
+        <img src="c:\Users\ryfik\Downloads\unnamed.jpg" alt="Strategi">
+    </div>
+</section>
 
-        <h2>Ett bilde</h2>
-        <img
-            src="https://picsum.photos/400/200"
-            alt="Et tilfeldig bilde"
-            width="400"
-        >
-        <!--
-            <img> brukes for å vise bilder. Den har INGEN sluttagg!
+<section class="info-box">
+    <h2>Det viktigste i spillet</h2>
+    <ul>
+        <li>Presisjon og sikting</li>
+        <li>Kommunikasjon</li>
+        <li>Kartforståelse</li>
+        <li>Økonomistyring</li>
+        <li>Lagarbeid</li>
+    </ul>
+</section>
 
-            Attributter:
-            • src   = "source" - hvor bildet ligger (URL eller filnavn)
-            • alt   = alternativ tekst (vises hvis bildet ikke lastes)
-            • width = bredden på bildet i piksler
+<div class="button-center">
+    <a class="main-button" href="side2.html">
+        Les mer om historien og utviklingen →
+    </a>
+</div>
 
-            Tips: Du kan bruke et bilde fra internett eller en lokal fil.
+</main>
 
-            Eksempel med lokal fil:
-            <img src="mitt-bilde.jpg" alt="Mitt bilde">
-        -->
-
-        <!-- ═══ LENKER ═══ -->
-        <h2>Lenker</h2>
-        <p>
-            Her er en lenke til
-            <a href="side2.html">side nummer to</a>.
-        </p>
-
-        <p>
-            Du kan også lenke til eksterne nettsider, som
-            <a href="https://www.nrk.no" target="_blank">NRK</a>.
-        </p>
-
-        <h2>Hva jeg har lært</h2>
-        <ul>
-            <li>HTML-struktur med DOCTYPE, html, head og body</li>
-            <li>Overskrifter og avsnitt</li>
-            <li>Hvordan legge til bilder</li>
-            <li>Hvordan lage lenker</li>
-        </ul>
-
-    </main>
-
-    <footer>
-        <p>Laget av S & R</p>
-    </footer>
+<footer>
+    <p>Laget av [A.M]</p>
+</footer>
 
 </body>
 </html>
+<a href="#" onclick="logout()">Logg ut</a>
